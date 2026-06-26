@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Avatar Quiz</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="styles.css" rel="stylesheet" />
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="question_buttons.js" defer></script>
+  </head>
+
+  <body>
+    <h1>Avatar The Last Airbender Quiz</h1>
+
+    <div class="container quizbox">
+      <div class="container border rounded p-3 mb-3">
+        <p>
+          Choose a question below
+          <span style="font-size:x-small">(button groups)</span>
+        </p>
+
+        <div class="btn-group">
+          <button class="qBtn btn btn-warning m-3" num="1">Question #1</button>
+
+          <a role="button" class="qBtn btn btn-warning m-3" href="#" num="2">Question #2</a>
+
+          <input type="button" class="btn btn-warning m-3 qBtn" value="Question #3" num="3" />
+        </div>
+
+        <p>
+          <span id="question">What creature taught the first people to earthbend?</span>
+          <span id="answer"></span>
+        </p>
+
+        <div class="d-grid gap-2 d-md-block">
+          <button id="check" class="btn btn-danger">Check Response</button>
+          <button class="btn btn-primary">Avatar Information</button>
+        </div>
+      </div>
+
+      <div class="container border rounded p-3 mb-3">
+        <p>
+          Who is known as the Blind Bandit?
+          <span style="font-size:x-small">(button groups)</span>
+        </p>
+
+        <div class="btn-group">
+          <button class="btn btn-info which_actor" choice="0">Katara</button>
+          <button class="btn btn-primary which_actor" choice="1">Zuko</button>
+          <button class="btn btn-success which_actor" choice="2">Toph</button>
+        </div>
+
+        <p id="eowen"></p>
+      </div>
+
+      <div class="container border rounded p-3 mb-3">
+        <p>
+          Select the members of Team Avatar
+          <span style="font-size:x-small">(checkboxes)</span>
+        </p>
+
+        <div class="btn-group-lg btn-group-toggle">
+          <input type="checkbox" class="btn-check shire" id="jet" />
+          <label class="btn btn-outline-warning" for="jet">Jet</label>
+
+          <input type="checkbox" class="btn-check shire" id="katara" correct />
+          <label class="btn btn-outline-warning" for="katara">Katara</label>
+
+          <input type="checkbox" class="btn-check shire" id="mai" />
+          <label class="btn btn-outline-warning" for="mai">Iroh</label>
+
+          <input type="checkbox" class="btn-check shire" id="toph" correct />
+          <label class="btn btn-outline-warning" for="toph">Toph</label>
+
+          <input type="checkbox" class="btn-check shire" id="aang" correct />
+          <label class="btn btn-outline-warning" for="aang">Aang</label>
+
+          <input type="checkbox" class="btn-check shire" id="sokka" correct />
+          <label class="btn btn-outline-warning" for="sokka">Sokka</label>
+        </div>
+
+        <button class="btn btn-warning mt-3" id="shire_characters">Are You Right?</button>
+        <p id="correct_shire_characters"></p>
+      </div>
+
+      <div class="container border rounded p-3">
+        <p>
+          Avatar Roku belonged to which nation?
+          <span style="font-size:x-small">(radio buttons)</span>
+        </p>
+
+        <div class="btn-group">
+          <label class="btn btn-secondary">
+            <input type="radio" name="wizards" id="water" />Water Tribe
+          </label>
+
+          <label class="btn btn-secondary">
+            <input type="radio" name="wizards" id="fire" checked />Fire Nation
+          </label>
+
+          <label class="btn btn-secondary">
+            <input type="radio" name="wizards" id="earth" />Earth Kingdom
+          </label>
+        </div>
+
+        <button class="btn btn-warning mt-3" id="which_wizard">Know Your Avatars?</button>
+        <p id="correct_wizard"></p>
+      </div>
+    </div>
+  </body>
+</html>
